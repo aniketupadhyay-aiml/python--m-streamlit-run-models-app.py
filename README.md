@@ -91,6 +91,12 @@ The main objective is to demonstrate how Machine Learning and NLP can be applied
 
 The system identifies patterns learned from its training dataset. Its predictions do not independently verify whether a news article is factually accurate.
 
+## Live Demo
+
+Try the application here:
+
+(https://fake-news-detection-p.streamlit.app/)
+
 ## Author
 
 BCA – Artificial Intelligence and Machine Learning Student
