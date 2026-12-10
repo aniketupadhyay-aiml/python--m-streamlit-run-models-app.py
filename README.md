@@ -1,5 +1,6 @@
 # python--m-streamlit-run-models-app.py
 FAKE NEWS DETECTION PROJECT PY
+
 # Fake News Detection System
 
 ## Project Overview
@@ -92,5 +93,4 @@ The system identifies patterns learned from its training dataset. Its prediction
 
 ## Author
 
-ANIKET KUMAR UPADHYAY --
 BCA – Artificial Intelligence and Machine Learning Student
