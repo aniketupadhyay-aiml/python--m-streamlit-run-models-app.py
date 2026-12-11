@@ -95,7 +95,7 @@ The system identifies patterns learned from its training dataset. Its prediction
 
 Try the application here:
 
-(https://fake-news-detection-p.streamlit.app/)
+(https://fake-news-detection-py.streamlit.app/)
 
 ## Author
 
